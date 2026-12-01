@@ -34,6 +34,7 @@ Requisitos - Node.js 22.13 ou mais novo
 
 Rodar - Dois cliques em `iniciar.bat`. Na primeira vez ele instala o que falta e abre o sistema em http://localhost:5173.
 
+
 Ou manualmente, em dois terminais:
 
 cd server && npm install && npm run dev     # API em http://localhost:3333
