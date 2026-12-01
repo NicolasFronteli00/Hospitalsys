@@ -1,0 +1,14 @@
+:root {
+  color-scheme: light;
+  --color-border: #e2e8f0;
+  --color-muted: #64748b;
+  --color-primary: #2563eb;
+  --color-navy: #0f172a;
+  --color-bg: #f8fafc;
+  --color-danger: #991b1b;
+  --radius-sm: 7px;
+  --radius-md: 10px;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
