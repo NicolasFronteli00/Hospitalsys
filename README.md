@@ -1,4 +1,4 @@
-## HospitalSys
+### HospitalSys
 
 * Autores:
 
@@ -24,7 +24,7 @@ Painel Administrativo: Visão geral de indicadores operacionais, gestão do corp
 
 
 
-Tecnologias Utilizadas:
+### Tecnologias Utilizadas:
 
 
 Front-end: React, Vite, TypeScript, React-Router e CSS.
@@ -34,17 +34,17 @@ Back-end: Node, Express, TypeScript e SQLite.
 
 
 
-Instalação: 
+### Instalação: 
 
 
-Requisitos - Node.js 22.13 ou mais novo
+### Requisitos - Node.js 22.13 ou mais novo
 
 
-Rodar - Dois cliques em `iniciar.bat`. Na primeira vez ele instala o que falta e abre o sistema em http://localhost:5173.
+### Rodar - Dois cliques em `iniciar.bat`. Na primeira vez ele instala o que falta e abre o sistema em http://localhost:5173.
 
 
 
-Ou manualmente, em dois terminais:
+### Ou manualmente, em dois terminais:
 
 
 cd server && npm install && npm run dev     # API em http://localhost:3333
@@ -54,8 +54,7 @@ cd server && npm install && npm run dev     # API em http://localhost:3333
 npm install && npm run dev                  # site em http://localhost:5173 
 
 
-
-Código de Autorização: HOSPITAL2026
+### Código de Autorização: HOSPITAL2026
 
 
 
