@@ -7,9 +7,7 @@
 * Laura Victoria de Azevedo Rodrigues-826220020
 * Nicolas Fronteli Freitas - 825138893
 
-
-
-* Descrição:
+###Descrição:
 
 O HospitalSys é uma plataforma web full-stack desenvolvida para modernizar e centralizar o fluxo de atendimento, agendamento de consultas e gestão operacional de unidades hospitalares e clínicas.
 
