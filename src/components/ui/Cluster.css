@@ -1,0 +1,4 @@
+.cluster { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.cluster--between { justify-content: space-between; }
+.cluster--spaced { margin-top: 16px; }
+.cluster--separated { margin-bottom: 14px; }

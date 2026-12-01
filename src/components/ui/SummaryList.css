@@ -1,0 +1,4 @@
+.summary-list { margin: 0; }
+.summary-list__row { display: grid; grid-template-columns: 130px 1fr; gap: 8px 12px; margin-top: 8px; }
+.summary-list__term { color: var(--color-muted); }
+.summary-list__value { margin: 0; font-weight: 600; }

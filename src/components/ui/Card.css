@@ -1,0 +1,6 @@
+.card { background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 16px; }
+.card--narrow { max-width: 480px; }
+.card--medium { max-width: 520px; }
+.card--wide { max-width: 560px; }
+.card--plain { border: 0; padding: 0; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }

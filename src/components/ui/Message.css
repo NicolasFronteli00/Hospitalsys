@@ -1,0 +1,3 @@
+.message { margin: 6px 0 0; font-size: 12px; }
+.message--error { color: var(--color-danger); }
+.message--note { color: var(--color-muted); }

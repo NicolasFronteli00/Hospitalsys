@@ -1,0 +1,5 @@
+.data-table { overflow-x: auto; background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+.data-table__table { border-collapse: collapse; width: 100%; min-width: 520px; }
+.data-table__head-cell, .data-table__cell { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--color-border); }
+.data-table__head-cell { color: var(--color-muted); font-size: 12px; background: var(--color-bg); }
+.data-table__row:last-child .data-table__cell { border-bottom: 0; }

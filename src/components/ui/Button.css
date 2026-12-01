@@ -1,0 +1,6 @@
+.button { border: 1px solid var(--color-primary); background: #fff; color: var(--color-primary); border-radius: var(--radius-sm); padding: 9px 16px; font-weight: 600; cursor: pointer; }
+.button--primary { background: var(--color-primary); color: #fff; }
+.button--danger { border-color: var(--color-danger); color: var(--color-danger); background: #fff; }
+.button--small { padding: 5px 10px; font-size: 12px; }
+.button--block { display: block; width: 100%; margin-top: 10px; text-align: center; }
+.button:disabled { opacity: .4; cursor: not-allowed; }

@@ -1,0 +1,7 @@
+.field { margin: 0; }
+.field--narrow { max-width: 300px; }
+.field__label { display: block; font-weight: 600; margin: 14px 0 6px; font-size: 13px; }
+.field__input, .field__select { width: 100%; background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px 12px; }
+.field__select { font-weight: 400; }
+.checkbox { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+.weekday-picker__title { display: block; font-weight: 600; margin: 14px 0 6px; font-size: 13px; }
