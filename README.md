@@ -37,6 +37,7 @@ Rodar - Dois cliques em `iniciar.bat`. Na primeira vez ele instala o que falta e
 Ou manualmente, em dois terminais:
 
 cd server && npm install && npm run dev     # API em http://localhost:3333
+
 npm install && npm run dev                  # site em http://localhost:5173 
 
 
