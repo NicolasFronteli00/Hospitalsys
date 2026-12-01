@@ -1,0 +1,12 @@
+.auth { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; background: #fff; }
+.auth__brand { background: var(--color-navy); color: #fff; padding: 48px; display: flex; flex-direction: column; justify-content: center; gap: 12px; }
+.auth__logo { font-weight: 700; font-size: 18px; }
+.auth__headline { font-size: 30px; margin: 0; max-width: 16ch; line-height: 1.15; }
+.auth__tagline { color: #94a3b8; max-width: 36ch; margin: 0; }
+.auth__form { padding: 40px; display: flex; flex-direction: column; justify-content: center; max-width: 470px; width: 100%; margin: auto; background: #fff; }
+@media (max-width: 800px) {
+  .auth { grid-template-columns: 1fr; min-height: 0; }
+  .auth__brand { padding: 22px; }
+  .auth__headline { font-size: 20px; }
+  .auth__form { padding: 22px; }
+}
