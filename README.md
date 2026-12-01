@@ -37,10 +37,12 @@ Back-end: Node, Express, TypeScript e SQLite.
 ### Instalação: 
 
 
-### Requisitos - Node.js 22.13 ou mais novo
+### Requisitos - 
+Node.js 22.13 ou mais novo
 
 
-### Rodar - Dois cliques em `iniciar.bat`. Na primeira vez ele instala o que falta e abre o sistema em http://localhost:5173.
+### Rodar - 
+Dois cliques em `iniciar.bat`. Na primeira vez ele instala o que falta e abre o sistema em http://localhost:5173.
 
 
 
